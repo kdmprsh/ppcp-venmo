@@ -4,7 +4,7 @@ $access_token = getAccessToken();
 
 /********** Create order Pay Load (intent AUTHORIZE, Venmo as payment source) ****/
 $postData = '{
-  "intent": "AUTHORIZE",
+  "intent": "CAPTURE",
   "payment_source": {
     "venmo": {
       "experience_context": {
