@@ -30,7 +30,7 @@ include('config.php');
 
   <!-- Include the PayPal JavaScript SDK (v5). enable-funding=venmo shows Venmo, intent must match the order intent.
        buyer-country=US is only for sandbox testing. -->
-  <script src="https://www.paypal.com/sdk/js?client-id=<?php echo clientId(); ?>&currency=USD&intent=authorize&enable-funding=venmo<?php echo (SANDBOX_FLAG ? '&buyer-country=US' : ''); ?>"></script>
+  <script src="https://www.paypal.com/sdk/js?client-id=<?php echo clientId(); ?>&currency=USD&intent=capture&enable-funding=venmo<?php echo (SANDBOX_FLAG ? '&buyer-country=US' : ''); ?>"></script>
 
   <script>
     var venmoButton = paypal.Buttons({
