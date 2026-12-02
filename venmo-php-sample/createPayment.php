@@ -19,7 +19,6 @@ $postData = '{
       "reference_id": "<YOUR BOOKING REFERENCE>",
       "description": "payment for <MENTION SERVICE DETAILS>",
       "custom_id": "<PASS ANY CUSTOM DETAILS THAT YOU WANT IN PAYPAL SETTLEMENT REPORT>",
-      "invoice_id": "<UNIQUE INVOICE ID>",
       "amount": {
         "currency_code": "USD",
         "value": "1.00",
