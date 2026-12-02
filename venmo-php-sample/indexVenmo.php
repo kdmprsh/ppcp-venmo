@@ -35,6 +35,7 @@ include('config.php');
   <script>
     var venmoButton = paypal.Buttons({
       fundingSource: paypal.FUNDING.VENMO,
+      enableVenmoSandbox: true,
       style: {
         layout: 'vertical',
         shape:  'rect',
